@@ -74,7 +74,7 @@ function Navbar() {
 
             <div className="min-w-0">
               <h1 className="truncate text-[22px] font-black leading-none text-[#0c4a2a] sm:text-2xl">
-                Native
+                Native Landscaping &amp; Tree Services
               </h1>
 
              <p className="mt-1 truncate text-[7px] font-extrabold uppercase tracking-[0.25em] text-[#056b36] sm:text-[8px]">
