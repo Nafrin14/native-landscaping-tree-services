@@ -1,0 +1,1 @@
+var e=`/assets/about-CAw-bvOR.webp`,t=`/assets/why-choose-us-lLBKEdvl.webp`;export{e as n,t};

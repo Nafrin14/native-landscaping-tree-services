@@ -1,0 +1,1 @@
+var e=`/assets/stump-grinding-CZK5_isG.webp`,t=`/assets/emergency-tree-32iW6JpF.webp`;export{e as n,t};
